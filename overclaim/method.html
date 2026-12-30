@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the maths works | Overclaim</title>
+<meta name="description" content="The formulas behind the Overclaim calculator, with a worked example and what the numbers cannot tell you.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFC72C">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script type="module" src="assets/site.js"></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="./">Overclaim</a><nav aria-label="Main"><a href="./#audit">The audit</a><a href="method.html">How the maths works</a></nav></header>
+<main class="doc">
+<h1>How the maths works</h1>
+<p class="lede">Every platform counts a sale it touched as a sale it caused. When one customer sees a Meta ad and then clicks a Google ad, both can claim the whole order. The calculator uses your sales total to limit how much of that can be true.</p>
+
+<h2>1. Compare claims with sales</h2>
+<p class="formula">Overclaim = sales claimed by all platforms − total sales</p>
+<p>If your platforms claim £498,000 and you sold £400,000, at least £98,000 of the claims cannot be real. That is the minimum. It assumes every single sale came from an ad.</p>
+
+<h2>2. Allow for sales you would make anyway</h2>
+<p class="formula">Highest real share = total sales × (1 − sales with ads off) ÷ claimed sales</p>
+<p>Some customers would buy with every ad switched off. If that is 25% of sales, ads can have driven £300,000 at most. So no more than 60% of the £498,000 can be real, on average. This step rests on your estimate, and it matters, so try a low and a high figure.</p>
+
+<h2>3. Work out what each channel must prove</h2>
+<p class="formula">Share that must be real = ad spend ÷ (claimed sales × margin before ads)</p>
+<p>Take £60,000 of spend, £228,000 of claimed sales and a 45% margin. The channel makes £102,600 if every claim is real, so it breaks even when 58% of them are. A figure above 100% means the channel loses money even on its own version of events.</p>
+
+<h2>4. Compare the two</h2>
+<ul>
+<li><b>Loses money on its own figures:</b> it needs more than 100% of its claims to be real.</li>
+<li><b>Needs proof:</b> it needs more than the highest real share.</li>
+<li><b>Too close to call:</b> it needs between 80% and 100% of the highest real share.</li>
+<li><b>Has headroom:</b> it needs less than that.</li>
+</ul>
+<p>The 80% line is a judgement, not a statistical test.</p>
+
+<h2>What this cannot tell you</h2>
+<ul>
+<li><b>Which channel is overclaiming.</b> The limit is an average across all of them. One may be honest while another claims nearly everything twice.</li>
+<li><b>What a customer is worth over time.</b> The sums use this month's margin. If customers reliably come back, you can afford to lose on a first order.</li>
+<li><b>Sales in other places.</b> If ads also drive sales in shops or on Amazon, include those sales in your total or the result will look too harsh.</li>
+<li><b>Cause.</b> Only a controlled test, such as pausing ads in some regions, shows what ads add.</li>
+</ul>
+
+<h2>Platforms can undercount too</h2>
+<p>Haus, which sells advertising tests, <a href="https://www.haus.io/blog/the-meta-report-lessons-from-640-haus-incrementality-experiments">reviewed 640 experiments on Meta</a>. It found that Meta drove about 15% more online sales than its 7-day click figures reported. That does not cancel an overclaim across all your platforms, but it is a good reason not to cut a channel on this calculator alone.</p>
+
+<h2>VAT is an easy mistake</h2>
+<p>Many UK shops send order values including 20% VAT to their ad platforms while finance reports sales without it. That alone makes returns look 20% better. Check your tracking settings, and tick the VAT box if it applies.</p>
+</main>
+<footer>
+  <p><b>Overclaim</b> is a trading name of <span data-config="legalName"></span>. <span data-config="address"></span>. <span data-config="email"></span></p>
+  <p><a href="method.html">How the maths works</a> <a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overclaim: check what your ad platforms say they sold</title>
+<meta name="description" content="Compare what Meta, Google and TikTok claim with what you sold. Free calculator, and a fixed-price independent ad spend audit for UK ecommerce brands.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFC72C">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script type="module" src="assets/app.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./">Overclaim</a>
+  <nav aria-label="Main"><a href="#audit">The audit</a><a href="method.html">How the maths works</a></nav>
+</header>
+
+<main>
+<section class="hero">
+  <h1>Your ad platforms are all claiming the same sale</h1>
+  <p class="lede">Meta says it sold it. So does Google. Add up what every platform claims, then compare it with what you sold.</p>
+
+  <div class="panel" id="result">
+    <p class="answer" aria-live="polite"><span id="big"></span> <span id="big-rest"></span></p>
+    <div class="chart">
+      <p class="bar-label"><b id="claimed-total"></b> claimed by your ad platforms</p>
+      <div class="track">
+        <div id="claims-bar" class="claims"></div>
+        <div id="excess" class="excess" hidden></div>
+        <div id="tip" class="tip" role="status" hidden></div>
+      </div>
+      <div class="track"><div id="sold-bar" class="sold"></div></div>
+      <p class="bar-label"><b id="sold-total"></b> you sold in total</p>
+      <ul id="legend" class="legend"></ul>
+    </div>
+    <ul id="facts" class="facts"></ul>
+  </div>
+</section>
+
+<section class="tool" aria-labelledby="tool-h">
+  <div class="tool-head">
+    <h2 id="tool-h">Put your own month in</h2>
+    <p id="example-note">You are looking at an example brand. Your figures stay in this browser.</p>
+    <button type="button" id="clear" class="btn">Clear the example</button>
+  </div>
+
+  <div class="fields">
+    <label>Total sales <small>After refunds, excluding VAT</small><span class="pre"><i>£</i><input id="revenue" class="num" inputmode="decimal" type="text"></span></label>
+    <label>Orders <small>Same month</small><input id="orders" class="num" inputmode="numeric" type="text"></label>
+    <label>Margin before ads <small>After product, delivery and payment costs</small><span class="post"><input id="marginPct" class="num" inputmode="decimal" type="text" data-max="100"><i>%</i></span></label>
+    <label>Orders from new customers <small>An estimate is fine</small><span class="post"><input id="newPct" class="num" inputmode="decimal" type="text" data-max="100"><i>%</i></span></label>
+    <label>Sales you would make with ads off <small>Your best guess</small><span class="post"><input id="baselinePct" class="num" inputmode="decimal" type="text" data-max="100"><i>%</i></span></label>
+  </div>
+
+  <table>
+    <thead><tr><th scope="col">Channel</th><th scope="col">Ad spend, £</th><th scope="col">Sales it claims, £</th><th scope="col">Must be real to break even</th><th scope="col">Verdict</th><th><span class="sr">Remove</span></th></tr></thead>
+    <tbody id="channels"></tbody>
+  </table>
+  <p id="input-error" class="error" role="alert"></p>
+  <div class="under">
+    <button type="button" id="add" class="btn">Add a channel</button>
+    <label class="check"><input type="checkbox" id="vat"> The platforms' figures include 20% VAT</label>
+  </div>
+  <p id="possible" class="note"></p>
+  <p class="note">The average hides differences. Brand search and retargeting reach people who already know you, so question them even when they look healthy. <a href="method.html">See the working</a></p>
+  <div class="actions">
+    <button type="button" id="print" class="btn">Print or save as PDF</button>
+    <button type="button" id="share" class="btn">Copy a link to this result</button>
+    <span id="share-status" role="status"></span>
+  </div>
+</section>
+
+<section class="audit" id="audit">
+  <div class="audit-in">
+    <h2>The calculator shows the gap. The audit shows what to do about it.</h2>
+    <p class="lede">An independent review of 12 months of ad spend, written for whoever signs the budget. AI agents do the analysis and a person checks every report before you get it. It arrives within five working days of your exports.</p>
+    <div class="cols">
+      <div>
+        <h3>What you get</h3>
+        <ul>
+          <li>Claimed sales against real sales, month by month</li>
+          <li>The share of each channel's claims that must be real to pay its way</li>
+          <li>What happened to total sales when spend went up or down</li>
+          <li>A call on every channel: keep, cut or test, with the monthly sum involved</li>
+          <li>A test plan for the biggest unknown, including how long it must run to give an answer</li>
+          <li>Written answers to your follow-up questions for 14 days</li>
+        </ul>
+      </div>
+      <div>
+        <h3>What you send</h3>
+        <ul>
+          <li>Weekly spend and conversion value from each ad platform</li>
+          <li>Weekly sales and orders from your shop</li>
+          <li>Your margin before ads</li>
+        </ul>
+        <p>Exports are enough. You hand over no logins and no customer data.</p>
+      </div>
+      <div class="buy">
+        <p class="price"><span data-config="price">£495</span> <small data-vat-note></small></p>
+        <p>One fixed fee for up to four paid channels. No retainer follows, and we do not manage ad accounts or take a cut of your spend.</p>
+        <a class="cta" data-order href="#audit">Order the audit</a>
+        <a class="pay" data-ask href="#audit" hidden>Ask a question first</a>
+        <p class="small">Spending under £3,000 a month? Use the free calculator instead. The fee would take too long to earn back.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="founder" data-founder hidden><h2></h2><p></p></section>
+
+<section class="faq">
+  <h2>Before you order</h2>
+  <details><summary>Who does the work?</summary><p>AI agents check your exports, run the numbers and draft the report. The sums come from a tested calculation engine, not from a chatbot's arithmetic. A person reads every report and approves it before it reaches you.</p></details>
+  <details><summary>Our agency already audits the account. Why pay for this?</summary><p>An agency audit usually asks how to run the ads better. This asks whether the spend makes money at all. It is a hard question to put to the team whose fee depends on the answer.</p></details>
+  <details><summary>Does this prove which ads work?</summary><p>No, and be wary of any report that says it does. Exports can rule out impossible claims and show where proof is missing. Only a controlled test proves cause, which is why the audit ends with a test you can run.</p></details>
+  <details><summary>Could the audit say we should spend more?</summary><p>Yes. Platforms can undercount too, especially if you also sell through shops or Amazon. If a channel has headroom, the audit says so.</p></details>
+  <details><summary>We already pay for an attribution tool.</summary><p>Keep it for daily decisions. The audit checks its totals against your sales and margin, which takes the argument about models out of the room.</p></details>
+</section>
+
+<section class="lead-wrap" data-if="leads" hidden>
+  <h2>Have a question about your result?</h2>
+  <form id="lead">
+    <label>Work email<input name="email" type="email" required maxlength="254" autocomplete="email"></label>
+    <label>Company <small>Optional</small><input name="company" type="text" maxlength="120" autocomplete="organization"></label>
+    <label>Your question <small>Optional</small><textarea name="question" rows="3" maxlength="1000"></textarea></label>
+    <label class="trap" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+    <label class="check"><input type="checkbox" name="include"> Include the figures I entered above</label>
+    <button class="cta" type="submit">Ask for a reply</button>
+    <p id="lead-status" role="status"></p>
+    <p class="small">You get a reply to your question, not a newsletter. <a href="privacy.html">How your details are used</a></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <p><b>Overclaim</b> is a trading name of <span data-config="legalName"></span>. <span data-config="address"></span>. <span data-config="email"></span></p>
+  <p><a href="method.html">How the maths works</a> <a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a></p>
+</footer>
+</body>
+</html>
